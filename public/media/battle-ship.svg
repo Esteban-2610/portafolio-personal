@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#07151b"/>
+  <rect x="30" y="30" width="840" height="540" rx="16" fill="#102b34" stroke="#5eecb2" stroke-width="2"/>
+  <text x="450" y="80" font-family="Arial" font-size="34" font-weight="700" text-anchor="middle" fill="#e8fff7">Battle-Ship</text>
+  <text x="450" y="118" font-family="Arial" font-size="14" text-anchor="middle" fill="#b3dacb">Java + Sockets</text>
+  <g font-family="Arial" font-size="16" fill="#d7f8ea">
+    <text x="110" y="200">● 8 × 8 Grid</text>
+    <text x="110" y="235">● Round Logic</text>
+    <text x="110" y="270">● Client/Server</text>
+    <text x="110" y="305">● Battle Flow</text>
+  </g>
+  <g opacity="0.9">
+    <rect x="500" y="170" width="260" height="260" rx="10" fill="none" stroke="#d7f8ea" stroke-width="2"/>
+    <g stroke="#d7f8ea" stroke-width="1">
+      <line x1="500" x2="760" y1="215" y2="215"/>
+      <line x1="500" x2="760" y1="260" y2="260"/>
+      <line x1="500" x2="760" y1="305" y2="305"/>
+      <line x1="500" x2="760" y1="350" y2="350"/>
+      <line x1="545" x2="545" y1="170" y2="430"/>
+      <line x1="590" x2="590" y1="170" y2="430"/>
+      <line x1="635" x2="635" y1="170" y2="430"/>
+      <line x1="680" x2="680" y1="170" y2="430"/>
+      <line x1="725" x2="725" y1="170" y2="430"/>
+    </g>
+    <text x="560" y="470" font-family="Arial" font-size="14" fill="#baf8d4">SERVER · CLIENT</text>
+  </g>
+</svg>

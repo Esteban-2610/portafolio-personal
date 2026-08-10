@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#1b1732"/>
+  <rect x="30" y="30" width="840" height="540" rx="16" fill="#312a55" stroke="#b4a8ff" stroke-width="2"/>
+  <text x="450" y="80" font-family="Arial" font-size="34" font-weight="700" text-anchor="middle" fill="#efeaff">Agenda de Contactos</text>
+  <text x="450" y="118" font-family="Arial" font-size="14" text-anchor="middle" fill="#d1d1ff">React + Vite</text>
+  <rect x="100" y="170" width="700" height="310" rx="12" fill="#211b3d" stroke="#b4a8ff" stroke-width="2"/>
+  <g font-family="Arial" font-size="20" fill="#ffffff">
+    <text x="140" y="230">Juan Pérez</text>
+    <text x="140" y="280">María López</text>
+    <text x="140" y="330">Carlos Gómez</text>
+    <text x="140" y="380">Ana Ramírez</text>
+  </g>
+  <g fill="#b4a8ff">
+    <circle cx="725" cy="225" r="30"/>
+    <circle cx="725" cy="275" r="30"/>
+    <circle cx="725" cy="325" r="30"/>
+    <circle cx="725" cy="375" r="30"/>
+  </g>
+  <text x="450" y="518" font-family="Arial" font-size="13" text-anchor="middle" fill="#efeaff">CRUD · LOGIN · CONTACTOS</text>
+</svg>

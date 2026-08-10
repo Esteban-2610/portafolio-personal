@@ -1,0 +1,11 @@
+.chart-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-hair);
+  border-radius: var(--radius-l);
+  padding: 22px 20px 8px;
+}
+
+.chart-card__title {
+  margin-bottom: 8px;
+  display: block;
+}
